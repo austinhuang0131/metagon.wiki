@@ -9,7 +9,6 @@ Metagon has two modes: Command mode and Keyboard mode. Keyboard mode is NOT avai
 * [Settings](Settings)
 
 ## Misc
-* [Change Log](Log)
 * [Host by Yourself](Selfhost)
 
 ## Support
