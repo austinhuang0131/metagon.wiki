@@ -8,8 +8,5 @@ Metagon has two modes: Command mode and Keyboard mode. Keyboard mode is NOT avai
 * [Fun](Fun)
 * [Settings](Settings)
 
-## Misc
-* [Host by Yourself](Selfhost)
-
 ## Support
 [![GitHub issues](https://img.shields.io/github/issues/austinhuang0131/metagon-telegram.svg)](https://github.com/austinhuang0131/metagon-telegram/issues) [![Telegram](https://img.shields.io/badge/telegram-%40austinhuang-0088cc.svg)](http://telegram.me/austinhuang)
