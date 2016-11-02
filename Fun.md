@@ -1,16 +1,16 @@
 ## Truth & Dare
 Returns a random Truth/Dare question.
 ### Truth
-* **Command Entry:** /truth
+* **Command Entry:** `/truth`
 * **Keyboard Entry:** Menu => Fun => Truth
 
 ### Dare
-* **Command Entry:** /dare
+* **Command Entry:** `/dare`
 * **Keyboard Entry:** Menu => Fun => Dare
 
 ## Yoda said...
 Returns a Yoda quote. _However it's very limited: There's only [91 quotes](https://github.com/hemanth/node-yoda-said)._
-* **Command Entry:** /yoda
+* **Command Entry:** `/yoda`
 * **Keyboard Entry:** Menu => Fun => Yoda Quote
 
 ## Chuck Norris
@@ -20,5 +20,8 @@ Returns a Chuck Norris joke. In Command mode you can even change the name of the
 
 ## 9gag
 Returns a random post from 9gag.
-* **Command Entry:** [WIP]
+* **Command Entry:**
+  * `/9gag trending`
+  * `/9gag <Section> <Hot/Fresh>` (For accepted `<Section>` inputs, type `/9gag list`)
+  * `/9gag search <Query>`
 * **Keyboard Entry:** Menu => Fun => 9gag
