@@ -15,7 +15,7 @@ Returns a Yoda quote. _However it's very limited: There's only [91 quotes](https
 
 ## Chuck Norris
 Returns a Chuck Norris joke. In Command mode you can even change the name of the main character.
-* **Command Entry:** [WIP]
+* **Command Entry:** `/joke`
 * **Keyboard Entry:** Menu => Fun => Chuck Norris
 
 ## 9gag
