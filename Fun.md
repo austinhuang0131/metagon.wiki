@@ -25,7 +25,7 @@ Returns a Chuck Norris joke. In Command mode you can even change the name of the
 * **Keyboard Entry:** Menu => Fun => Chuck Norris
 
 ## 9gag
-Returns a random post from 9gag.
+Returns a random post from 9gag. NSFW section requires [NSFW config](https://github.com/austinhuang0131/metagon-telegram/wiki/Settings#nsfw-config).
 * **Command Entry:**
   * `/9gag trending`
   * `/9gag <Section> <Hot/Fresh>` (For accepted `<Section>` inputs, type `/9gag list`)
