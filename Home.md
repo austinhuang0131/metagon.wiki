@@ -5,6 +5,6 @@ Metagon has two modes: Command mode and Keyboard mode. Keyboard mode is NOT avai
 `<Required Perimeter> [Optional Perimeter]`
 
 * [Images](Images)
-* ~~[Utility](Utility)~~ WIP
+* [Utility](Utility)
 * [Fun](Fun)
 * [Settings](Settings)
