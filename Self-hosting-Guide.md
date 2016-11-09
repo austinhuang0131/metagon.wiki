@@ -1,0 +1,66 @@
+# Preparation
+1. Download Node.js, newest.
+2. Download Git, newest. (For Mac OSX, you don't need to download Git since you should have it already. Thanks, Apple.)
+3. Clone it.
+```
+$ git clone https://github.com/austinhuang0131/lydia-1.git
+```
+## Hosting on a local computer
+🗒 Note: I am using Mac OSX which is UNIX. The windows procedure should be the same but if there is error please open an issue.
+
+⚠️ Warning: Unless your process (Both ngrok and the bot) is always running without interruption, you have to do the preparation every time.
+
+1. Get [ngrok](https://ngrok.com/download).
+2. After you install it, open your terminal. You should be able to do `./ngrok http 8080` or `ngrok http 8080`.
+3. You can see a URL: `https://(something).ngrok.io`. That is your tunnel address. Write it down. **Make sure it is https!!!**
+4. Don't quit (Control-C)/close the ngrok process until you finished running your bot. You also need to ensure that your process will be kept when your computer goes asleep.
+
+## Hosting remotely
+I believe you should have the URL already. All you have to do is just write down the URL. **Make sure it is https!!!**
+
+The script itself supports both OpenShift and normal SSHs (eg. Heroku), so you don't need to change the script itself.
+
+# setup.json
+⚠️ Warning: **If you are hosting on a local computer, since ngrok assigns you random address when you open it every time, you need to change as well.** Unless you paid ngrok for a reserved address, or you are hosting it remotely.
+```json
+{
+    "telegram": "000000000:???????????????????????",
+    "myid": 265228448,
+    "kik_token": "?????????-?????????",
+    "kik_username": "example_bot",
+    "kik_url": "",
+    "bitly_token": ""
+}
+```
+## Telegram
+The Telegram bot token can be acquired from [@BotFather](http://telegram.me/botfather). If you don't need the Telegram bot, just leave it like this.
+```json
+"telegram": "",
+```
+
+## MyID
+Your ID can be acquired from [@userinfobot](http://telegram.me/userinfobot). Used to identify the owner. This is required if you are running the Telegram bot. Please input it as a number, not a string.
+```json
+"wrong": "265228448",
+"right": 265228448,
+```
+
+## Kik
+The Kik bot token can be acquired from [Kik Developers](http://dev.kik.com). If you don't need the Kik bot, just leave the token like this.
+```json
+"kik_token": "",
+```
+For the `kik_name`, just input your bot's username, not the display name.
+
+For the `kik_url`, input your webhook address in the preparation chapter.
+
+## Bitly_Token
+A Bitly token can be acquired from [Bitly website](https://bitly.com/a/oauth_apps). REQUIRED.
+
+# Then?
+```
+$ cd ./path/to/lydia
+$ npm install
+(Should be no error)
+$ npm start
+```
