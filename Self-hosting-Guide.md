@@ -33,10 +33,7 @@ The script itself supports both OpenShift and normal SSHs (eg. Heroku), so you d
 }
 ```
 ## Telegram
-The Telegram bot token can be acquired from [@BotFather](http://telegram.me/botfather). If you don't need the Telegram bot, just leave it like this.
-```json
-"telegram": "",
-```
+The Telegram bot token can be acquired from [@BotFather](http://telegram.me/botfather).
 
 ## MyID
 Your ID can be acquired from [@userinfobot](http://telegram.me/userinfobot). Used to identify the owner. This is required if you are running the Telegram bot. Please input it as a number, not a string.
@@ -46,10 +43,8 @@ Your ID can be acquired from [@userinfobot](http://telegram.me/userinfobot). Use
 ```
 
 ## Kik
-The Kik bot token can be acquired from [Kik Developers](http://dev.kik.com). If you don't need the Kik bot, just leave the token like this.
-```json
-"kik_token": "",
-```
+The Kik bot token can be acquired from [Kik Developers](http://dev.kik.com).
+
 For the `kik_name`, just input your bot's username, not the display name.
 
 For the `kik_url`, input your webhook address in the preparation chapter.
@@ -57,6 +52,22 @@ For the `kik_url`, input your webhook address in the preparation chapter.
 ## Bitly_Token
 A Bitly token can be acquired from [Bitly website](https://bitly.com/a/oauth_apps). REQUIRED.
 
+## What should I do if I only need one bot instead of two?
+The `start.js` is already separated with the comments shown below, so you can just make the unneeded part into comments. (`/* */`)
+
+⚠️ WARNING: Don't remove the basic and error handling part.
+```js
+...
+// Above: Basic
+// Below: Telegram
+...
+// Above: Telegram
+// Below: Kik
+...
+// Above: Kik
+// Below: Error handling
+...
+```
 # Then?
 ```
 $ cd ./path/to/lydia
