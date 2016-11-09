@@ -8,6 +8,9 @@ Metagon has two modes: Command mode and Keyboard mode. Keyboard mode is NOT avai
 * [Fun](Fun)
 * [Settings](Settings)
 
+## Kik Commands
+WIP
+
 ## Misc
 ### Changelog
 I am lazy to write another changelog. [Go to release page.](https://github.com/austinhuang0131/metagon-telegram/releases)
