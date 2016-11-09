@@ -1,5 +1,7 @@
-## Telegram Commands
-Metagon has two modes: Command mode and Keyboard mode. Keyboard mode is NOT available in group chats, because Telegram simply doesn't support it, also privacy mode for this bot is enabled.
+## Commands
+For Telegram, Metagon has two modes: Command mode and Keyboard mode. Keyboard mode is NOT available in group chats, because Telegram simply doesn't support it, also privacy mode for this bot is enabled.
+
+For Kik, only command mode is available.
 
 `<Required Perimeter> [Optional Perimeter]`
 
@@ -7,9 +9,6 @@ Metagon has two modes: Command mode and Keyboard mode. Keyboard mode is NOT avai
 * [Utility](Utility)
 * [Fun](Fun)
 * [Settings](Settings)
-
-## Kik Commands
-WIP
 
 ## Misc
 ### Changelog
