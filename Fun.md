@@ -1,4 +1,4 @@
-## Truth & Dare
+## Truth & Dare ![Telegram](https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Telegram_logo.svg/24px-Telegram_logo.svg.png) ![Kik](https://upload.wikimedia.org/wikipedia/en/thumb/2/22/Kik_Messenger_logo.png/24px-Kik_Messenger_logo.png)
 Returns a random Truth/Dare question.
 ### Truth
 * **Command Entry:** `/truth`
@@ -8,12 +8,12 @@ Returns a random Truth/Dare question.
 * **Command Entry:** `/dare`
 * **Keyboard Entry:** Menu => Fun => Dare
 
-## Yoda said...
+## Yoda said... ![Telegram](https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Telegram_logo.svg/24px-Telegram_logo.svg.png) ![Kik](https://upload.wikimedia.org/wikipedia/en/thumb/2/22/Kik_Messenger_logo.png/24px-Kik_Messenger_logo.png)
 Returns a Yoda quote. _However it's very limited: There's only [91 quotes](https://github.com/hemanth/node-yoda-said)._
 * **Command Entry:** `/yoda`
 * **Keyboard Entry:** Menu => Fun => Yoda Quote
 
-## Chuck Norris
+## Chuck Norris ![Telegram](https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Telegram_logo.svg/24px-Telegram_logo.svg.png)
 Returns a Chuck Norris joke. In Command mode you can even change the name of the main character.
 * **Command Entry:** `/joke [Option]`. List of accepted options...
   * `+e`: Explicit joke only
@@ -24,7 +24,7 @@ Returns a Chuck Norris joke. In Command mode you can even change the name of the
   * By default (leave `[Option]` empty), normal jokes are shown only.
 * **Keyboard Entry:** Menu => Fun => Chuck Norris
 
-## 9gag
+## 9gag ![Telegram](https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Telegram_logo.svg/24px-Telegram_logo.svg.png)
 Returns a random post from 9gag. NSFW section requires [NSFW config](https://github.com/austinhuang0131/metagon-telegram/wiki/Settings#nsfw-config).
 * **Command Entry:**
   * `/9gag trending`
