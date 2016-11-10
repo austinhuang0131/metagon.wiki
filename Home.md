@@ -22,3 +22,16 @@ Interestingly I don't have PayPal (After receiving 5 Singapore Dollars from a ra
 * If you have BitCoins, here's [my Coinbase](https://www.coinbase.com/austinhuang).
 
 **You are NOT given any special perks from donating.**
+### Future Availability
+|Platform|Remark|Plan|
+|---|---|---|
+|Skype|Waiting Microsoft answer me [this](https://github.com/Microsoft/BotBuilder/issues/1607)|Yes|
+|GroupMe|Will be released together with Skype version|Yes|
+|Line|Will work but English users are low|Yes|
+|Slack|Possible but a lot of work|Low|
+|FaceBook Messenger|Cannot figure out its strange API application|Low|
+|KakaoTalk|API documentation is [in Korean only](https://developers.kakao.com/)|No|
+|WhatsApp|Does not have an API|No|
+|WeChat|I don't want to get doxed^|No|
+
+^ WeChat requires a Chinese personal ID number, address and cell phone number for API registrations. I actually have all of them (I am Chinese) but I am not going to take the risk of getting caught.
