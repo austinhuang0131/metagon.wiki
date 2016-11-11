@@ -1,8 +1,12 @@
 ## Commands
-For Telegram, Metagon has two modes: Command mode and Keyboard mode. Keyboard mode is NOT available in group chats, because Telegram simply doesn't support it, also privacy mode for this bot is enabled.
+For both Telegram and Kik, Metagon has two modes: Command mode and Keyboard mode. 
 
-For Kik, only command mode is available.
+### Group Chat
+Telegram: Keyboard mode is NOT available in group chats because Telegram simply doesn't support it. Also, privacy mode for this bot is enabled.
 
+Kik: In group chats, you can click the "Reply" link to open keyboard mode. You can also ignore the slash prefix when using command mode, for example, `@lydia_bot cat` will show you a cat image as well as `@lydia_bot /cat`.
+
+### List
 `<Required Perimeter> [Optional Perimeter]`
 
 * [Images](Images)
