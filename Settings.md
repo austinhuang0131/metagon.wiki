@@ -1,5 +1,5 @@
 ## Entry Method
-* **By Command:** /settings
+* **By Command:** `/settings` for the menu and `/nsfw` `/notif` for directly changing the config
 * **By Keyboard:** Menu => Settings
 
 ## NSFW config
