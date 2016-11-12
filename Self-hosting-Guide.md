@@ -20,6 +20,11 @@ I believe you should have the URL already. All you have to do is just write down
 
 The script itself supports both OpenShift and normal SSHs (eg. Heroku), so you don't need to change the script itself.
 
+You can also click one of the following buttons:
+
+[![LAUNCH ON OpenShift](http://launch-shifter.rhcloud.com/launch/light/LAUNCH ON.svg)](https://openshift.redhat.com/app/console/application_type/custom?&cartridges[]=https://raw.githubusercontent.com/icflorescu/openshift-cartridge-nodejs/master/metadata/manifest.yml&initial_git_url=https://github.com/austinhuang0131/lydia-1.git&name=lydia)[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/austinhuang0131/lydia-1/)
+
+
 # setup.json
 ⚠️ Warning: **If you are hosting on a local computer, since ngrok assigns you random address when you open it every time, you need to change as well.** Unless you paid ngrok for a reserved address, or you are hosting it remotely.
 ```json
