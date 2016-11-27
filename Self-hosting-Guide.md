@@ -58,14 +58,14 @@ For the `kik_name`, just input your bot's username, not the display name.
 For the `kik_url`, input your webhook address in the preparation chapter.
 
 ## Bitly_Token
-A Bitly token can be acquired from [Bitly website](https://bitly.com/a/oauth_apps). REQUIRED.
+A Bitly token can be acquired from [Bitly website](https://bitly.com/a/oauth_apps). REQUIRED. IT IS NOT DIFFICULT.
 
 ## ibsearch
 An IbSearch token can be acquired from [IbSearch.xxx](https://ibsearch.xxx/api/). It seems to be not required but...
 > Requests without API key can be done once in 3 seconds from one IP. Requests with (free) API key can be done each second per IP.
 
 ## Pixiv
-[Register a Pixiv account](http://pixiv.net) and input your username and password.
+[Register a Pixiv account](http://pixiv.net) and input your username and password. Leave them empty (`""`) to disable pixiv commands.
 
 # Then?
 ```
