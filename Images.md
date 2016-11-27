@@ -4,5 +4,33 @@ I don't think I need to explain it.
 * Command Entry: `/cat` `/penguin` `/snake`
 * Keyboard Entry: Menu => Images => Cat / Penguin / Snake
 
-## Anime Images
-Coming soon!
+## Anime Images ![Telegram](https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Telegram_logo.svg/24px-Telegram_logo.svg.png)
+### Pixiv
+Searches images from [pixiv](http://pixiv.net).
+
+* Command Entry: `/pixiv <Query>`
+* Keyboard Entry: Menu => Images => Anime => Pixiv
+
+#### Query
+
+* `Query`: Include this tag.
+* `-Query`: Exclude this tag.
+* `+` separates tags.
+* Since there is no tags with space in pixiv, all query with spaces will be treated as a query. (Well fellow user, that's just for reference, there's no difference when you use it)
+
+For users who don't have [NSFW Config](/austinhuang0131/lydia/wiki/settings#nsfw-config), `-R-18 -R-18G` is automatically enabled at the end of your query.
+
+### IbSearch
+Searches images from [IbSearch.xxx](http://ibsearch.xxx) which covers most boorus (gelbooru, danbooru, rule34, furrybo, yandere, konachan, safebooru, xbooru, e621, Überbooru). Requires [NSFW Config](/austinhuang0131/lydia/wiki/settings#nsfw-config) (Even with `rating:s` it still shows lewd images, so that's the thing I have to do).
+
+* Command Entry: `/ibsearch [Query]`
+* Keyboard Entry: Menu => Images => Anime => IbSearch
+
+#### Query
+For all queries, `random: ` is added before your query to increase randomness of the result (So you are more likely getting different images when you execute it multiple times. Wait, *why do you execute it multiple times?*).
+
+* `Query`: Include this tag.
+* `-Query`: Exclude this tag.
+* Space separates tags.
+* There's no tags with space. However when you need them, use `_`, for example `animal_ears`.
+* For other rules click [here](https://ibsearch.xxx/api/v1/images#qtags). However, most of them are unnecessary.
