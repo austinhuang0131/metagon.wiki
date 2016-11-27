@@ -1,10 +1,8 @@
 # Preparation
 1. Download Node.js, newest.
-2. Download Git, newest. (For Mac OSX, you don't need to download Git since you should have it already. Thanks, Apple.)
-3. Clone it.
-```
-$ git clone https://github.com/austinhuang0131/lydia-1.git
-```
+2. Download a release from [here](https://github.com/austinhuang0131/lydia/releases). Cloning the repo is not suggested. Also, it will NOT remind you to update, so check updates by yourself.
+3. Unzip.
+
 ## Hosting on a local computer
 🗒 Note: I am using Mac OSX which is UNIX. The windows procedure should be the same but if there is error please open an issue.
 
