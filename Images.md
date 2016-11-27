@@ -20,6 +20,8 @@ Searches images from [pixiv](http://pixiv.net).
 
 For users who don't have [NSFW Config](/austinhuang0131/lydia/wiki/settings#nsfw-config), `-R-18 -R-18G` is automatically enabled at the end of your query.
 
+Japanese tags is suggested, as the majority pixiv users are Japanese (But there are also a lot of Chinese which is sometimes considered as a majority too, as well as some Koreans and Americans. Chinese users use Japanese tags to label their work for more traffic, but Koreans and Americans don't. *Who knows.*).
+
 ### IbSearch
 Searches images from [IbSearch.xxx](http://ibsearch.xxx) which covers most boorus (gelbooru, danbooru, rule34, furrybo, yandere, konachan, safebooru, xbooru, e621, Überbooru). Requires [NSFW Config](/austinhuang0131/lydia/wiki/settings#nsfw-config) (Even with `rating:s` it still shows lewd images, so that's the thing I have to do).
 
