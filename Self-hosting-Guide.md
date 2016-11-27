@@ -35,7 +35,8 @@ You can also click one of the following buttons:
     "bitly_token": "",
     "ibsearch": "",
     "pixiv_username": "",
-    "pixiv_password": ""
+    "pixiv_password": "",
+    "truthanddare": ""
 }
 ```
 ## Telegram
@@ -64,6 +65,11 @@ An IbSearch token can be acquired from [IbSearch.xxx](https://ibsearch.xxx/api/)
 
 ## Pixiv
 [Register a Pixiv account](http://pixiv.net) and input your username and password. Leave them empty (`""`) to disable pixiv commands.
+
+## Truth and Dare
+Go [here](https://github.com/TheRealUnknownDeveloper/TruthAndDareBot-Discord-Edition/issues/new) and say you are introduced by austinhuang0131 and you are going to use the API on a Telegram/Kik bot. You should also leave an email. *He* will give you the password which you will fill in here.
+
+If he rejects, just delete the truth and dare parts from the script.
 
 # Then?
 ```
