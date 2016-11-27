@@ -18,7 +18,7 @@ Kik: In group chats, you can click the "Reply" link to open keyboard mode. You c
 ### Changelog
 I am lazy to write another changelog. [Go to release page.](https://github.com/austinhuang0131/metagon-telegram/releases)
 ### Donate
-I think most people don't want to donate (Metagon is literally built at no cost. Including hosting, coding, and these APIs). However, we know that [free host](https://openshift.redhat.com) does not have long uptime and requires manual restarts. **So you can donate for a better uptime**!
+I think most people don't want to donate (Metagon is literally built at no cost. Including hosting, coding, and these APIs). ~~However, we know that [free host](https://openshift.redhat.com) does not have long uptime and requires manual restarts. **So you can donate for a better uptime**!~~ Even we solved the uptime problem, you can still donate for better APIs!
 
 Interestingly I don't have PayPal (After receiving 5 Singapore Dollars from a random guy, PayPal locked my account. I am NOT resolving it.). So...
 
