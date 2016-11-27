@@ -34,7 +34,10 @@ You can also click one of the following buttons:
     "kik_token": "?????????-?????????",
     "kik_username": "example_bot",
     "kik_url": "",
-    "bitly_token": ""
+    "bitly_token": "",
+    "ibsearch": "",
+    "pixiv_username": "",
+    "pixiv_password": ""
 }
 ```
 ## Telegram
@@ -56,6 +59,13 @@ For the `kik_url`, input your webhook address in the preparation chapter.
 
 ## Bitly_Token
 A Bitly token can be acquired from [Bitly website](https://bitly.com/a/oauth_apps). REQUIRED.
+
+## ibsearch
+An IbSearch token can be acquired from [IbSearch.xxx](https://ibsearch.xxx/api/). It seems to be not required but...
+> Requests without API key can be done once in 3 seconds from one IP. Requests with (free) API key can be done each second per IP.
+
+## Pixiv
+[Register a Pixiv account](http://pixiv.net) and input your username and password.
 
 # Then?
 ```
