@@ -1,3 +1,5 @@
+⚠️ Warning: **DISABLE INLINE MODE** or the bot could die anytime.
+
 # Preparation
 1. Download Node.js, newest.
 2. Download a release from [here](https://github.com/austinhuang0131/lydia/releases). Cloning the repo is not suggested. Also, it will NOT remind you to update, so check updates by yourself.
