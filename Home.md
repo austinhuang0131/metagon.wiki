@@ -20,7 +20,7 @@ I am lazy to write another changelog. [Go to release page.](https://github.com/a
 ### Donate
 I think most people don't want to donate. But even Metagon is literally built at no cost (Including hosting, coding, and these APIs), money can still help us improve! Right now, Bitcoin is the ONLY option.
 
-[![DONATE NOW!!!](http://www.bitcoin-chan.com/wp-content/uploads/2014/01/bcchan_donate_256x89.png)](http://coinbase.com/austinhuang)
+[![DONATE NOW!!!](http://www.bitcoin-chan.com/wp-content/uploads/2014/01/bcchan_donate_small.png)](http://coinbase.com/austinhuang)
 
 **You are NOT given any special perks from donating.**
 ### Future Availability
