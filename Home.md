@@ -15,6 +15,8 @@ Kik: In group chats, you can click the "Reply" link to open keyboard mode. You c
 * [Settings](Settings)
 
 ## Misc
+### Privacy (Official version only)
+Your username can be collected for improving your experience (I mean I will contact you for suggestions). Your messages **toward the bot** (Commands, DM with bot, etc.) can be also collected. Any of the information collected from our users will NOT be provided to any third party.
 ### Changelog
 I am lazy to write another changelog. [Go to release page.](https://github.com/austinhuang0131/metagon-telegram/releases)
 ### Donate
