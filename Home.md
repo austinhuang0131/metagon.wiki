@@ -20,7 +20,6 @@ Your username can be collected for improving your experience (I mean I will cont
 ### Changelog
 I am lazy to write another changelog. [Go to release page.](https://github.com/austinhuang0131/metagon-telegram/releases)
 ### Donate
-I think most people don't want to donate. But even Metagon is literally built at no cost (Including hosting, coding, and these APIs), money can still help us improve! Right now, Bitcoin is the ONLY option.
 
 [![DONATE NOW!!!](http://www.bitcoin-chan.com/wp-content/uploads/2014/01/bcchan_donate_small.png)](http://coinbase.com/austinhuang)
 
