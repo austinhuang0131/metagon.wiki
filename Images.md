@@ -9,7 +9,7 @@ I don't think I need to explain it.
 Searches images from [pixiv](http://pixiv.net).
 
 * Command Entry: `/pixiv <Query>`
-* Keyboard Entry: Menu => Images => Anime => Pixiv
+* Keyboard Entry: Menu => Images => Pixiv
 
 #### Query
 
@@ -26,7 +26,7 @@ Japanese tags is suggested, as the majority pixiv users are Japanese (But there 
 Searches images from [IbSearch.xxx](http://ibsearch.xxx) which covers most boorus (gelbooru, danbooru, rule34, furrybo, yandere, konachan, safebooru, xbooru, e621, Überbooru). Requires [NSFW Config](/austinhuang0131/lydia/wiki/settings#nsfw-config) (Even with `rating:s` it still shows lewd images, so that's the thing I have to do).
 
 * Command Entry: `/ibsearch [Query]`
-* Keyboard Entry: Menu => Images => Anime => IbSearch
+* Keyboard Entry: Menu => Images => IbSearch
 
 #### Query
 For all queries, `random: ` is added before your query to increase randomness of the result (So you are more likely getting different images when you execute it multiple times. Wait, *why do you execute it multiple times?*).
