@@ -36,3 +36,12 @@ For all queries, `random: ` is added before your query to increase randomness of
 * Space separates tags.
 * There's no tags with space. However when you need them, use `_`, for example `animal_ears`.
 * For other rules click [here](https://ibsearch.xxx/api/v1/images#qtags). However, most of them are unnecessary.
+
+## Imgur ![Telegram](https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Telegram_logo.svg/24px-Telegram_logo.svg.png)
+Search Imgur images.
+
+* Command Entry: `/imgur [Query]`
+* Keyboard Entry: Menu => Images => Imgur
+
+### Query
+[![Rule](https://cdn.discordapp.com/attachments/188796780597477376/264894105807486976/Screen_Shot_2016-12-31_at_6.14.11_PM.png)](https://api.imgur.com/endpoints/gallery#gallery-search)
