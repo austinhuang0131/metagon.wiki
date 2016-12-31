@@ -38,7 +38,8 @@ You can also click one of the following buttons:
     "ibsearch": "",
     "pixiv_username": "",
     "pixiv_password": "",
-    "truthanddare": ""
+    "truthanddare": "",
+    "imgur": ""
 }
 ```
 ## Telegram
@@ -73,6 +74,8 @@ Go [here](https://github.com/TheRealUnknownDeveloper/TruthAndDareBot-Discord-Edi
 
 If he rejects, just delete the truth and dare parts from the script.
 
+## Imgur
+Your imgur client ID. Get one [here](https://imgur.com/account/settings/apps). Your client secret is unnecessary.
 # Then?
 ```
 $ cd ./path/to/lydia
