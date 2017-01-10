@@ -17,12 +17,12 @@ Searches images from [pixiv](http://pixiv.net).
 
 * `Query`: Include this tag.
 * `-Query`: Exclude this tag.
-* `+` separates tags.
+* `+` separates tags when multiple tags are present.
 * Since there is no tags with space in pixiv, all query with spaces will be treated as a query. (Well fellow user, that's just for reference, there's no difference when you use it)
 
 For users who don't have [NSFW Config](/austinhuang0131/lydia/wiki/settings#nsfw-config), `-R-18 -R-18G` is automatically enabled at the end of your query.
 
-Japanese tags is suggested, as the majority pixiv users are Japanese (But there are also a lot of Chinese which is sometimes considered as a majority too, as well as some Koreans and Americans. Chinese users use Japanese tags to label their work for more traffic, but Koreans and Americans don't. *Who knows.*).
+Japanese tags are suggested, as the majority pixiv users are Japanese (But there are also a lot of Chinese which is sometimes considered as a majority too, as well as some Koreans and Americans. Chinese users use Japanese tags to label their work for more traffic, but Koreans and Americans don't. *Who knows.*).
 
 ### IbSearch
 Searches images from [IbSearch.xxx](http://ibsearch.xxx) which covers most boorus (gelbooru, danbooru, rule34, furrybo, yandere, konachan, safebooru, xbooru, e621, Überbooru). Requires [NSFW Config](/austinhuang0131/lydia/wiki/settings#nsfw-config) (Even with `rating:s` it still shows lewd images, so that's the thing I have to do).
@@ -47,3 +47,9 @@ Search Imgur images.
 
 ### Query
 [![Rule](https://cdn.discordapp.com/attachments/188796780597477376/264894105807486976/Screen_Shot_2016-12-31_at_6.14.11_PM.png)](https://api.imgur.com/endpoints/gallery#gallery-search)
+
+## Flickr ![Telegram](https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Telegram_logo.svg/24px-Telegram_logo.svg.png)
+Search somehow-higher-quality Flickr images.
+
+* Command Entry: `/imgur [Query]`
+* Keyboard Entry: Menu => Images => Imgur
