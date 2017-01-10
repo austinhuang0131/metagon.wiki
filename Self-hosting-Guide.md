@@ -76,6 +76,10 @@ If he rejects, just delete the truth and dare parts from the script.
 
 ## Imgur
 Your imgur client ID. Get one [here](https://imgur.com/account/settings/apps). Your client secret is unnecessary.
+
+## Flickr
+Your flickr API key. Get one [here](https://www.flickr.com/services/apps/create/apply/) (Non-Commercial, right?). Your client secret is unnecessary.
+
 # Then?
 ```
 $ cd ./path/to/lydia
