@@ -4,7 +4,7 @@ For both Telegram and Kik, Metagon has two modes: Command mode and Keyboard mode
 ### Command Modes
 Telegram: Keyboard mode is NOT available in group chats because Telegram simply doesn't support it. Also, privacy mode for this bot is enabled. **This bot is NOT an inline bot.**
 
-Kik: In group chats, you can click the "Reply" button to open keyboard mode. Command mode is NOT available, but you can use the last word (like the `b` in `Menu => a => b`) written in the command reference to access the command faster.
+Kik: In group chats, you can click the "Reply" button to open keyboard mode. Command mode is only available WITHOUT the `/` prefix (Excluding `/start`) and will redirect you to keyboard mode.
 
 ### List
 `<Required Perimeter> [Optional Perimeter]`
