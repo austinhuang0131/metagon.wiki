@@ -16,7 +16,7 @@ Kik: In group chats, you can click the "Reply" button to open keyboard mode. Com
 
 ## Misc
 ### Privacy (Official version only)
-Your username can be collected for improving your experience (I mean I will contact you for suggestions. Please, don't report me when I contact you. Thank you.). Your messages **toward the bot** (Commands, DM with bot, etc.) can be also collected. Any of the information collected from our users will NOT be provided to any third party, however, your data could be accessible by third parties (which is my VPS provider, citing [Openshift Online SERVICES AGREEMENT, Section 4.2](https://www.openshift.com/legal/terms.html) and [Redhat Privacy Statement](https://www.redhat.com/en/about/privacy-policy)).
+Your username can be collected for improving your experience (I mean I will contact you for suggestions. Please, DO NOT report me when I contact you. Thank you.). Your messages **toward the bot** (Commands, DM with bot, etc.) can be also collected for debugging purposes. Any of the information collected from our users will NOT be provided to any third party, however, your data is made to be accessible by third parties (which is my VPS provider, citing [Openshift Online SERVICES AGREEMENT, Section 4.2](https://www.openshift.com/legal/terms.html) and [Redhat Privacy Statement](https://www.redhat.com/en/about/privacy-policy)).
 ### Changelog
 I am lazy to write another changelog. [Go to release page.](https://github.com/austinhuang0131/metagon-telegram/releases)
 ### Donate
