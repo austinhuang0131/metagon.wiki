@@ -40,6 +40,10 @@ You can also click one of the following buttons:
     "pixiv_password": "",
     "truthanddare": "",
     "imgur": ""
+    "yelp": {
+	"clientId": "",
+	"clientSecret": ""
+    }
 }
 ```
 ## Telegram
@@ -70,7 +74,7 @@ An IbSearch token can be acquired from [IbSearch.xxx](https://ibsearch.xxx/api/)
 [Register a Pixiv account](http://pixiv.net) and input your username and password. Leave them empty (`""`) to disable pixiv commands.
 
 ## Truth and Dare
-Go [here](https://github.com/TheRealUnknownDeveloper/TruthAndDareBot-Discord-Edition/issues/new) and say you are introduced by austinhuang0131 and you are going to use the API on a Telegram/Kik bot. You should also leave an email. *He* will give you the password which you will fill in here.
+Go [here](https://discord.gg/QCkgh9H) and say you are introduced by austinhuang0131 and you are going to use the API on a Telegram/Kik bot. You should also leave an email. *He* will give you the password which you will fill in here.
 
 If he rejects, just delete the truth and dare parts from the script.
 
@@ -79,6 +83,9 @@ Your imgur client ID. Get one [here](https://imgur.com/account/settings/apps). Y
 
 ## Flickr
 Your flickr API key. Get one [here](https://www.flickr.com/services/apps/create/apply/) (Non-Commercial, right?). Your client secret is unnecessary.
+
+## Yelp
+Your Yelp fusion (v3) application credentials.
 
 # Then?
 ```
