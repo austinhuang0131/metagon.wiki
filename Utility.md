@@ -31,3 +31,15 @@ Will show you the occupancy, ping time and the server icon.
 * Keyboard Entry: Menu => Utility => Minecraft User
 
 Will show you the username, UUID and skin pictures.
+
+## Yelp ![Telegram](https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Telegram_logo.svg/24px-Telegram_logo.svg.png)
+There are two parts:
+### Search
+* Keyboard Entry Only: Menu => Utility => Yelp
+
+Gives you first 10 best matches with their address, rating, and command to view details.
+
+### Detail
+* Command Entry Only: `/yelp <Business-ID>`
+
+Using the view detail command given in the search function, it gives you address, telephone, opening times, rating, price level and link to yelp.
