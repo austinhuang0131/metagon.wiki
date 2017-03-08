@@ -39,7 +39,7 @@ You can also click one of the following buttons:
     "pixiv_username": "",
     "pixiv_password": "",
     "truthanddare": "",
-    "imgur": ""
+    "imgur": "",
     "yelp": {
 	"clientId": "",
 	"clientSecret": ""
