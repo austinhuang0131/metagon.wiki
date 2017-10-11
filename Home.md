@@ -21,14 +21,9 @@ Your username can be collected for improving your experience (I mean I will cont
 I am lazy to write another changelog. [Go to release page.](https://github.com/austinhuang0131/metagon-telegram/releases)
 ### Donate
 
-[![DONATE NOW!!!](http://www.bitcoin-chan.com/wp-content/uploads/2014/01/bcchan_donate_small.png)](http://coinbase.com/austinhuang)
+Automatic: [![Bitcoins](https://cdn4.iconfinder.com/data/icons/payment-method/160/payment_method_bitcoin-128.png)](http://coinbase.com/austinhuang) [![PayPal](https://cdn4.iconfinder.com/data/icons/payment-method/160/payment_method_paypal-128.png)](https://www.paypal.me/discordtel)
 
-<form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
-<input type="hidden" name="cmd" value="_s-xclick">
-<input type="hidden" name="hosted_button_id" value="X5F25CULLN2GU">
-<input type="image" src="https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif" border="0" name="submit" alt="PayPal - The safer, easier way to pay online!">
-<img alt="" border="0" src="https://www.paypalobjects.com/en_US/i/scr/pixel.gif" width="1" height="1">
-</form>
+Available but ask me first: Digital gift certificates, PerfectMoney, SEPA Direct Debit, Wechat Money
 
 **You are NOT given any special perks from donating.**
 ### Future Availability
