@@ -23,6 +23,13 @@ I am lazy to write another changelog. [Go to release page.](https://github.com/a
 
 [![DONATE NOW!!!](http://www.bitcoin-chan.com/wp-content/uploads/2014/01/bcchan_donate_small.png)](http://coinbase.com/austinhuang)
 
+<form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
+<input type="hidden" name="cmd" value="_s-xclick">
+<input type="hidden" name="hosted_button_id" value="X5F25CULLN2GU">
+<input type="image" src="https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif" border="0" name="submit" alt="PayPal - The safer, easier way to pay online!">
+<img alt="" border="0" src="https://www.paypalobjects.com/en_US/i/scr/pixel.gif" width="1" height="1">
+</form>
+
 **You are NOT given any special perks from donating.**
 ### Future Availability
 |Platform|Remark|Plan|
@@ -31,7 +38,8 @@ I am lazy to write another changelog. [Go to release page.](https://github.com/a
 |GroupMe|Will be released together with Skype version|Yes|
 |Line|Will work but English users are low|Yes|
 |Slack|Possible but a lot of work|Low|
-|FaceBook Messenger|Cannot figure out its strange API application|Low|
+|Kik|Bad environment|Low|
+|FaceBook Messenger|Cannot figure out its strange API application|No|
 |KakaoTalk|API documentation is [in Korean only](https://developers.kakao.com/)|No|
 |WhatsApp|Does not have an API|No|
 |WeChat|I don't want to get doxed^|No|
