@@ -1,10 +1,7 @@
 ## Commands
-For both Telegram and Kik, Metagon has two modes: Command mode and Keyboard mode. 
 
 ### Command Modes
 Telegram: Keyboard mode is NOT available in group chats because Telegram simply doesn't support it. Also, privacy mode for this bot is enabled. **This bot is NOT an inline bot.**
-
-Kik: In group chats, you can click the "Reply" button to open keyboard mode. Command mode is only available WITHOUT the `/` prefix (Excluding `/start`) and will redirect you to keyboard mode.
 
 ### List
 `<Required Perimeter> [Optional Perimeter]`
@@ -23,7 +20,7 @@ I am lazy to write another changelog. [Go to release page.](https://github.com/a
 [![PayPal](https://cdn4.iconfinder.com/data/icons/payment-method/160/payment_method_paypal-64.png)](https://www.paypal.me/discordtel) 
 [![Bitcoins](https://cdn4.iconfinder.com/data/icons/payment-method/160/payment_method_bitcoin-64.png)](http://coinbase.com/austinhuang)
 
-Available but ask me first: Digital gift certificates (If useable in Canada), Ethereum, Litecoin, PerfectMoney, SEPA Direct Debit, Wechat Money
+Available but ask me first: Digital gift certificates (If useable in Canada), Ethereum, Interac E-transfer (Canada only), Litecoin, PerfectMoney, SEPA Direct Debit (Europe only), Wechat Money
 
 **You are NOT given any special perks from donating.**
 ### Future Availability
