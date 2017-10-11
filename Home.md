@@ -20,10 +20,10 @@ Your username can be collected for improving your experience (I mean I will cont
 ### Changelog
 I am lazy to write another changelog. [Go to release page.](https://github.com/austinhuang0131/metagon-telegram/releases)
 ### Donate
+[![PayPal](https://cdn4.iconfinder.com/data/icons/payment-method/160/payment_method_paypal-32.png)](https://www.paypal.me/discordtel) 
+[![Bitcoins](https://cdn4.iconfinder.com/data/icons/payment-method/160/payment_method_bitcoin-32.png)](http://coinbase.com/austinhuang)
 
-Automatic: [![Bitcoins](https://cdn4.iconfinder.com/data/icons/payment-method/160/payment_method_bitcoin-128.png)](http://coinbase.com/austinhuang) [![PayPal](https://cdn4.iconfinder.com/data/icons/payment-method/160/payment_method_paypal-128.png)](https://www.paypal.me/discordtel)
-
-Available but ask me first: Digital gift certificates, PerfectMoney, SEPA Direct Debit, Wechat Money
+Available but ask me first: Digital gift certificates (If useable in Canada), Ethereum, Litecoin, PerfectMoney, SEPA Direct Debit, Wechat Money
 
 **You are NOT given any special perks from donating.**
 ### Future Availability
