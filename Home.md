@@ -22,7 +22,7 @@ I am lazy to write another changelog. [Go to release page.](https://github.com/a
 
 Available but ask me first: Digital gift certificates (If useable in Canada), Ethereum, Interac E-transfer (Canada only), Litecoin, PerfectMoney, SEPA Direct Debit (Europe only), Wechat Money
 
-**You are NOT given any special perks from donating.**
+**You are NOT given any special perks from donating,** unless you can think of one.
 ### Future Availability
 |Platform|Remark|Plan|
 |---|---|---|
@@ -34,6 +34,6 @@ Available but ask me first: Digital gift certificates (If useable in Canada), Et
 |FaceBook Messenger|Cannot figure out its strange API application|No|
 |KakaoTalk|API documentation is [in Korean only](https://developers.kakao.com/)|No|
 |WhatsApp|Does not have an API|No|
-|WeChat|I don't want to get doxed^|No|
+|WeChat|I don't want to get doxed\*|No|
 
-^ WeChat requires a Chinese personal ID number, address and cell phone number for API registrations. I actually have all of them (I am Chinese) but I am not going to take the risk of getting caught.
+\*WeChat requires a Chinese personal ID number, address and cell phone number for API registrations. I actually have all of them (I am Chinese) but I am not going to take the risk of getting caught.
