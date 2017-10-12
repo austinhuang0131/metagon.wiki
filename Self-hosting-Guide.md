@@ -31,10 +31,8 @@ You can also click one of the following buttons:
 {
     "telegram": "000000000:???????????????????????",
     "myid": 265228448,
-    "kik_token": "?????????-?????????",
-    "kik_username": "example_bot",
-    "kik_url": "",
     "bitly_token": "",
+    "pastebin": "",
     "ibsearch": "",
     "pixiv_username": "",
     "pixiv_password": "",
@@ -66,23 +64,23 @@ For the `kik_url`, input your webhook address in the preparation chapter.
 ## Bitly_Token
 A Bitly token can be acquired from [Bitly website](https://bitly.com/a/oauth_apps). REQUIRED. IT IS NOT DIFFICULT.
 
-## ibsearch
+## Pastebin
+A Pastebin token can be acquired from [Pastebin](http://pastebin.com/api#1). REQUIRED. IT IS NOT DIFFICULT.
+
+## IBSearch
 An IbSearch token can be acquired from [IbSearch.xxx](https://ibsearch.xxx/api/). It seems to be not required but...
 > Requests without API key can be done once in 3 seconds from one IP. Requests with (free) API key can be done each second per IP.
 
+Tokens need to be renewed yearly (Free).
+
 ## Pixiv
-[Register a Pixiv account](http://pixiv.net) and input your username and password. Leave them empty (`""`) to disable pixiv commands.
-
-## Truth and Dare
-Go [here](https://discord.gg/QCkgh9H) and say you are introduced by austinhuang0131 and you are going to use the API on a Telegram/Kik bot. You should also leave an email. *He* will give you the password which you will fill in here.
-
-If he rejects, just delete the truth and dare parts from the script.
+[Register a Pixiv account](http://pixiv.net) and input your username and password. Leave them empty (`""`) to disable Pixiv commands.
 
 ## Imgur
-Your imgur client ID. Get one [here](https://imgur.com/account/settings/apps). Your client secret is unnecessary.
+Your Imgur client ID. Get one [here](https://imgur.com/account/settings/apps). Your client secret is unnecessary.
 
 ## Flickr
-Your flickr API key. Get one [here](https://www.flickr.com/services/apps/create/apply/) (Non-Commercial, right?). Your client secret is unnecessary.
+Your Flickr API key. Get one [here](https://www.flickr.com/services/apps/create/apply/) (Non-Commercial, right?). Your client secret is unnecessary.
 
 ## Yelp
 Your Yelp fusion (v3) application credentials.
