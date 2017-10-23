@@ -13,7 +13,9 @@ Telegram: Keyboard mode is NOT available in group chats because Telegram simply 
 
 ## Misc
 ### Privacy (Official version only)
-Your username can be collected for improving your experience (I mean I will contact you for suggestions. Please, DO NOT report me when I contact you. Thank you.). Your messages **toward the bot** (Commands, DM with bot, etc.) can be also collected for debugging purposes. Any of the information collected from our users will NOT be provided to any third party. The VPS is currently hosted by [@ASIANBOI](http://t.me/ASIANBOI).
+Your username and your messages **toward the bot** (Commands, personal messages with bot, etc.) are also collected for debugging and analysis purposes. Any of the information collected from our users will NOT be provided to any third party except the VPS provider.
+
+The VPS is currently hosted by [Redhat Openshift](http://openshift.com).
 
 ### Changelog
 I am lazy to write another changelog. [Go to release page.](https://github.com/austinhuang0131/metagon-telegram/releases)
