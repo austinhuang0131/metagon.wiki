@@ -13,7 +13,7 @@ Telegram: Keyboard mode is NOT available in group chats because Telegram simply 
 
 ## Misc
 ### Privacy (Official version only)
-Your username and your messages **toward the bot** (Commands, personal messages with bot, etc.) are also collected for debugging and analysis purposes. Any of the information collected from our users will NOT be provided to any third party except the VPS provider.
+Your username and your messages **toward the bot** (Commands, personal messages with bot, etc.) are collected for debugging and analysis purposes. Any of the information collected from our users will NOT be provided to any third party except the VPS provider.
 
 The VPS is currently hosted by [Redhat Openshift](http://openshift.com).
 
