@@ -1,7 +1,1 @@
-If you like me, start using me!!!
-
-[![Telegram](https://img.shields.io/badge/Telegram-%40metagon__bot-0088cc.svg)](http://telegram.me/metagon_bot)
-
-If you have any question, don't hesitate to ask!
-
-[![GitHub issues](https://img.shields.io/github/issues/austinhuang0131/metagon.svg)](https://github.com/austinhuang0131/metagon/issues)[![Telegram](https://img.shields.io/badge/Telegram-%40austinhuang-0088cc.svg)](http://telegram.me/austinhuang)
+Old docs. Please use http://metagon.cf for the latest info.
